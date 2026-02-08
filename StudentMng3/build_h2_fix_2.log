@@ -1,0 +1,58 @@
+> Task :compileJava UP-TO-DATE
+> Task :processResources UP-TO-DATE
+> Task :classes UP-TO-DATE
+> Task :resolveMainClassName UP-TO-DATE
+
+> Task :bootRun
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.2)
+
+2026-02-08T13:32:56.476+05:30  INFO 21508 --- [StudentMng3] [  restartedMain] c.example.demo.StudentMng3Application    : Starting StudentMng3Application using Java 24.0.2 with PID 21508 (D:\study\react\StudentMng3\StudentMng3\build\classes\java\main started by My PC in D:\study\react\StudentMng3\StudentMng3)
+2026-02-08T13:32:56.479+05:30  INFO 21508 --- [StudentMng3] [  restartedMain] c.example.demo.StudentMng3Application    : No active profile set, falling back to 1 default profile: "default"
+2026-02-08T13:32:56.532+05:30  INFO 21508 --- [StudentMng3] [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-02-08T13:32:56.532+05:30  INFO 21508 --- [StudentMng3] [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-02-08T13:32:57.177+05:30  INFO 21508 --- [StudentMng3] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-02-08T13:32:57.179+05:30  INFO 21508 --- [StudentMng3] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2026-02-08T13:32:57.215+05:30  INFO 21508 --- [StudentMng3] [  restartedMain] .RepositoryConfigurationExtensionSupport : Spring Data JDBC - Could not safely identify store assignment for repository candidate interface com.example.demo.dao.Stdrepository; If you want this repository to be a JDBC repository, consider annotating your entities with one of these annotations: org.springframework.data.relational.core.mapping.Table.
+2026-02-08T13:32:57.217+05:30  INFO 21508 --- [StudentMng3] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 31 ms. Found 0 JDBC repository interfaces.
+2026-02-08T13:32:57.229+05:30  INFO 21508 --- [StudentMng3] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-02-08T13:32:57.230+05:30  INFO 21508 --- [StudentMng3] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-02-08T13:32:57.257+05:30  INFO 21508 --- [StudentMng3] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 22 ms. Found 1 JPA repository interface.
+2026-02-08T13:32:57.808+05:30  INFO 21508 --- [StudentMng3] [  restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-02-08T13:32:57.822+05:30  INFO 21508 --- [StudentMng3] [  restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-02-08T13:32:57.823+05:30  INFO 21508 --- [StudentMng3] [  restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-02-08T13:32:57.881+05:30  INFO 21508 --- [StudentMng3] [  restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1348 ms
+2026-02-08T13:32:58.024+05:30  INFO 21508 --- [StudentMng3] [  restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-02-08T13:32:58.095+05:30  INFO 21508 --- [StudentMng3] [  restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.1.Final
+2026-02-08T13:32:58.607+05:30  INFO 21508 --- [StudentMng3] [  restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-02-08T13:32:58.647+05:30  INFO 21508 --- [StudentMng3] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-02-08T13:32:58.833+05:30  INFO 21508 --- [StudentMng3] [  restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+2026-02-08T13:32:58.834+05:30  INFO 21508 --- [StudentMng3] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-02-08T13:32:58.863+05:30  WARN 21508 --- [StudentMng3] [  restartedMain] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-02-08T13:32:58.887+05:30  INFO 21508 --- [StudentMng3] [  restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:testdb]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: TESTDB/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-02-08T13:32:59.758+05:30  INFO 21508 --- [StudentMng3] [  restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: create table student (stdid integer generated by default as identity, stdbranch varchar(255), stdname varchar(255), primary key (stdid))
+2026-02-08T13:32:59.821+05:30  INFO 21508 --- [StudentMng3] [  restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-02-08T13:32:59.914+05:30  INFO 21508 --- [StudentMng3] [  restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-02-08T13:33:00.031+05:30  WARN 21508 --- [StudentMng3] [  restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-02-08T13:33:00.412+05:30  INFO 21508 --- [StudentMng3] [  restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-02-08T13:33:00.416+05:30  INFO 21508 --- [StudentMng3] [  restartedMain] c.example.demo.StudentMng3Application    : Started StudentMng3Application in 4.358 seconds (process running for 4.921)
+^C
